@@ -1,0 +1,4 @@
+.venv/
+src/*
+!src/app.py
+!src/app_relationship.py
